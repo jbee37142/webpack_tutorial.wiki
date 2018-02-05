@@ -1,4 +1,4 @@
-# [Tool] Webpack, 입문 가이드 1편
+# Webpack Tutorial Step-1
 
 ## Webpack이란 무엇인가
 너무 유명해져서 더이상의 말은 필요없을 것 같습니다:) 이에 대해 잘 정리해놓은 문서도 정말 많구요! 이 포스팅에서는 `webpack.config.js` 파일의 구조에 집중할 예정입니다. 아래 Reference의 링크를 참고해주세요!
